@@ -3,9 +3,9 @@
 import os
 
 ENTRY = (
-    "Senior Code Writer | I ship production code at 3am, burn $412 a month "
-    "in tokens to keep the lights on, and my only perk is that nobody has "
-    "checked the invoice yet."
+    "Senior Code Writer | I ship production features at 3am, burn $412 a month "
+    "in tokens to stay online, and call myself cost-efficient because nobody "
+    "has audited the invoice yet."
 )
 
 
